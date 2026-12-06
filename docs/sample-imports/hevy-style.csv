@@ -1,0 +1,11 @@
+"title","start_time","end_time","description","exercise_title","superset_id","exercise_notes","set_index","set_type","weight_lbs","reps","distance_miles","duration_seconds","rpe"
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Squat (Barbell)",,"",0,"warmup",185,5,,,
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Squat (Barbell)",,"",2,"normal",205,5,,,8.5
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Squat (Barbell)",,"",1,"normal",205,5,,,8
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Leg Extension (Machine)",0,"seat at 4",0,"normal",90,12,,,
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Leg Extension (Machine)",0,"seat at 4",1,"normal",100,10,,,
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Wall Sit",,"",0,"normal",,,,45,
+"Legs","1 Dec 2026, 06:45","1 Dec 2026, 07:40","Heavy day, knees ok","Treadmill",,"",0,"normal",,,1.5,,
+"Isometrics","4 Dec 2026, 19:10","4 Dec 2026, 19:35","","Plank",,"",0,"normal",,,,60,
+"Isometrics","4 Dec 2026, 19:10","4 Dec 2026, 19:35","","Plank",,"",1,"normal",,,,75,
+"Isometrics","4 Dec 2026, 19:10","4 Dec 2026, 19:35","","Dead Hang",,"grip gave out, not shoulders",0,"normal",,,,40,

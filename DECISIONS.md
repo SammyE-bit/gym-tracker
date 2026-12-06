@@ -67,3 +67,107 @@ Every one can be reversed. Format: **decision** — why — alternatives.
   be entered". — Alt: force adding to the library.
 - **Seed library never overwrites your edits.** A seed entry is inserted only
   once by id; it is never re-inserted or overwritten.
+
+## Muscle map
+
+- **Drawn in-house** (`src/components/MuscleMap.tsx`): a plain front/back
+  figure as inline SVG, one region per id in `src/data/muscles.ts`, left/right
+  shapes mirrored so they always match. No third-party artwork, so no licence
+  to track. Colours only from the `--body-fill`, `--body-stroke`,
+  `--primary-muscle`, `--secondary-muscle` vars. A muscle in both lists shows
+  as primary. — Alts: an openly licensed SVG body map from another project
+  (not used: licence not checked in its own repo this run, and their muscle
+  ids differ from ours); an image per muscle; a text list only.
+- **App icons are a placeholder** (dark-grey dumbbell on light grey, also used
+  for `favicon.svg`), rendered from SVG with Playwright. Sammy designs the real
+  icon. — Alt: keep the Vite default icon.
+
+## Exercise library
+
+Details and the full mapping: `docs/LIBRARY.md`.
+
+- **Source: yuhonas/free-exercise-db, The Unlicense (public domain).** License
+  checked in the repo's own `LICENSE.md` (commit `1932bd8`), copy in
+  `LICENSES/free-exercise-db.txt`. Bundled, not fetched at runtime. — Alts:
+  wger (CC-BY-SA data, needs attribution and share-alike), ExerciseDB API
+  (not open), writing the whole library by hand.
+- **Kept strength, powerlifting, olympic weightlifting and strongman; dropped
+  stretching, plyometrics and cardio (202 of 880).** They aren't logged as
+  weight x reps. — Alt: keep everything (Sammy can still add any by hand).
+- **Dataset "shoulders" split into front/side/rear delts by name** (rear delt /
+  face pull / reverse fly / rotation / rows / pulldowns -> rear; lateral /
+  upright row -> side; everything else, e.g. presses and front raises -> front).
+  Woodchops, side bends, twists and oblique moves get `obliques`. — Alts: one
+  "shoulders" muscle (loses the detail the muscle map shows); hand-tag all ~300
+  shoulder entries.
+- **Generated one-line descriptions** ("A cable exercise for the triceps.")
+  because the dataset has none; dataset instructions kept as written. Form
+  notes left empty unless real ones were written. — Alt: leave descriptions
+  empty.
+- **Reused dataset entries where a genuine match exists and added aliases**
+  (e.g. Triceps Pushdown also answers to "tricep pushdown", "bar pushdown",
+  "rope pressdown" goes to the rope version; Cable Crossover = high-to-low fly;
+  Standing Cable Lift = low-to-high woodchopper; Seated Leg Curl = "leg curl").
+  Short form notes were added to those entries. — Alt: author new entries
+  with Sammy's exact names (would duplicate dataset entries).
+- **Authored 13 entries** with muscles, 6 steps and form notes each: Standing
+  Cable Row; High Cable Chest Press; Low Cable Chest Press; Single-Arm High
+  Cable Chest Press; Single-Arm Cable Chest Press; Single-Arm Low Cable Chest
+  Press; Single-Arm Cable Fly (High to Low); Single-Arm Cable Fly (Low to
+  High); Cable Lateral Raise; Cable Squat; Cable Romanian Deadlift; Cable Side
+  Bend; Assisted Pull-Up (machine). Sammy should glance over these.
+
+## Workout, library and exercise screens (agent E)
+
+- **New workout is created on the first non-blank character of its name**, then
+  the URL swaps to `#/workout/:id` and focus moves to the name field so typing
+  carries on. — Alts: create on blur; an explicit "Create" button.
+- **Clearing a workout's name keeps the last saved name** and shows "A workout
+  needs a name" until one is typed. — Alt: allow blank names.
+- **"Start session" is disabled while a workout has no exercises.** — Alt:
+  allow empty sessions.
+- **Typed name: Enter/Add adds it directly only on an exact name/alias match**
+  (`findByName`); otherwise it asks "Add '<name>' to your library?". Fuzzy
+  suggestions are tapped, never auto-picked. — Alt: Enter takes the top
+  suggestion.
+- **The quick "add to library" form's "Notes" field is saved as the
+  exercise's form notes** (shown under "Form and technique"). Same for the
+  Add exercise screen. — Alt: a separate notes field (needs a schema change).
+- **Library search shows up to 50 results in one list** (library and My lifts
+  mixed, ranked); with an empty search the full list shows, My lifts at the
+  bottom. — Alt: keep the two sections while searching.
+- **Library pick mode returns with browser Back** after adding, so the
+  workout screen isn't duplicated in history.
+
+## Data layer, sessions and CSV import (recorded by the coordinator)
+
+- **Exercise search** matches names and aliases, any word order, prefixes, and
+  small typos (1 letter for 4–6-letter words, 2 for longer). — Alt: exact
+  prefix only (stricter, fewer surprises, but "lat pulldwn" finds nothing).
+- **A new set starts blank and in lb.** No numbers carry over from earlier
+  sets or sessions (prefill is a proposal, not spec). — Alt: copy the unit of
+  the set above (would help if you log in kg).
+- **Garbage numbers are stored as blank** (not-a-number becomes empty). — Never
+  an error; blank sets are normal.
+- **Seconds and note are tucked behind "+ seconds / note"** on each set, and
+  shown automatically when a set has them. — Keeps weight × reps quick. — Alt:
+  always show all four fields.
+- **Finished sessions are read-only**; you can delete one (with confirmation).
+  — The spec asks for saving and viewing; editing old sessions wasn't asked
+  for. — Alt: allow reopening a finished session to edit.
+- **CSV rows are grouped into sessions** by workout name + start time (or by
+  calendar day when the file has no time).
+- **CSV rows with no weight, reps or seconds are skipped** (e.g. cardio) and
+  counted in the preview. — Alt: keep them as notes (in PROPOSALS.md).
+- **Imported exercise names link to the library only on an exact name/alias
+  match;** otherwise they stay name-only. Imports never create library entries.
+  — Alt: a review list to confirm matches (in PROPOSALS.md).
+- **Re-importing the same file doesn't double your history:** a session that
+  exactly matches one already stored (same start, workout, exercises and set
+  counts) is skipped. Nothing existing is ever changed. — This goes slightly
+  beyond the spec's "never overwrites"; it's there so an accidental second
+  import can't clutter history. — Alt: always add everything.
+- **Ambiguous dates like 03/04/2026 default to month/day/year** (US), with a
+  switch on the import screen. Dates with a day above 12 are read either way.
+- **The exercise library is bundled into the app (≈0.7 MB of JSON),** making
+  the main file ~1.1 MB. It's cached for offline use. — Alt: load it lazily.

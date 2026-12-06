@@ -1,0 +1,236 @@
+[
+  {
+    "id": "gt:standing-cable-row",
+    "name": "Standing Cable Row",
+    "aliases": ["standing row", "cable row standing", "standing cable rows"],
+    "description": "A standing cable row for the upper back and lats, done at a chest-height pulley.",
+    "primaryMuscles": ["middle-back", "lats"],
+    "secondaryMuscles": ["biceps", "rear-delts", "traps", "forearms", "abdominals"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set the pulley to about chest height and attach a V-bar, rope or two handles.",
+      "Grab the attachment, step back until the weight lifts off the stack, and stand with knees soft and feet hip-width or staggered.",
+      "Start with arms straight in front of you and shoulders reaching forward slightly.",
+      "Pull the handle toward your lower ribs, driving the elbows back and squeezing the shoulder blades together.",
+      "Pause briefly, then let the arms straighten under control until you feel the stretch across the upper back.",
+      "Repeat for the set without leaning back to move the weight."
+    ],
+    "formNotes": "Keep your torso still and upright; the pull should come from the back and arms, not from rocking. Brace your abs so the cable doesn't pull you forward. Lead with the elbows and keep the shoulders down, away from the ears."
+  },
+  {
+    "id": "gt:cable-chest-press-high",
+    "name": "High Cable Chest Press",
+    "aliases": ["cable chest press high", "high-to-low cable chest press", "high to low cable press", "decline cable chest press", "cable decline press"],
+    "description": "A standing two-arm cable press from high pulleys, pressing down and forward to work the lower chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts", "triceps"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set both pulleys above shoulder height and attach a handle to each.",
+      "Take a handle in each hand, step forward into a staggered stance and lean your torso slightly forward.",
+      "Start with your hands beside your chest, elbows bent and slightly below the hands.",
+      "Press both handles down and forward until your arms are nearly straight and your hands meet in front of your lower chest.",
+      "Pause, then bring the handles back to the start under control.",
+      "Repeat for the set."
+    ],
+    "formNotes": "Press on a downward angle, in line with the cables. Keep the shoulder blades pulled back and down and the chest up. Don't let the shoulders roll forward at the end of the press."
+  },
+  {
+    "id": "gt:cable-chest-press-low",
+    "name": "Low Cable Chest Press",
+    "aliases": ["cable chest press low", "low-to-high cable chest press", "low to high cable press", "incline cable press standing"],
+    "description": "A standing two-arm cable press from low pulleys, pressing up and forward to work the upper chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts", "triceps"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set both pulleys at the lowest position and attach a handle to each.",
+      "Take a handle in each hand and step forward into a staggered stance so the cables run up behind you.",
+      "Start with your hands beside your chest, elbows bent and below the hands.",
+      "Press both handles up and forward until your arms are nearly straight and your hands meet at about upper-chest to eye level.",
+      "Pause, then lower the handles back to the start under control.",
+      "Repeat for the set."
+    ],
+    "formNotes": "Press on an upward angle, in line with the cables. Keep the ribs down and avoid arching the lower back to push the weight. Keep the shoulder blades pulled back throughout."
+  },
+  {
+    "id": "gt:single-arm-cable-chest-press-high",
+    "name": "Single-Arm High Cable Chest Press",
+    "aliases": ["single arm cable chest press high", "one-arm high cable press", "single-arm high-to-low cable press", "one arm cable chest press high"],
+    "description": "A standing one-arm cable press from a high pulley, pressing down and forward to work the lower chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts", "triceps", "obliques"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set one pulley above shoulder height and attach a single handle.",
+      "Stand facing away from the stack, take the handle in one hand and step forward into a staggered stance.",
+      "Start with your hand beside your chest, elbow bent.",
+      "Press the handle down and forward until your arm is nearly straight, finishing in front of your lower chest.",
+      "Return the handle to the start under control.",
+      "Finish all reps, then switch arms."
+    ],
+    "formNotes": "Keep your hips and shoulders square; don't let the cable twist your torso. Brace your abs to resist the rotation. Keep the working shoulder down and back."
+  },
+  {
+    "id": "gt:single-arm-cable-chest-press",
+    "name": "Single-Arm Cable Chest Press",
+    "aliases": ["single arm cable chest press middle", "one-arm cable chest press", "single-arm cable press", "one arm cable press", "single arm middle cable press"],
+    "description": "A standing one-arm cable press from a chest-height pulley for the chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts", "triceps", "obliques"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set one pulley at about chest height and attach a single handle.",
+      "Stand facing away from the stack, take the handle in one hand and step forward into a staggered stance.",
+      "Start with your hand beside your chest, elbow bent and slightly below shoulder height.",
+      "Press the handle straight forward until your arm is nearly straight.",
+      "Return the handle to the start under control.",
+      "Finish all reps, then switch arms."
+    ],
+    "formNotes": "Keep your hips and shoulders square; don't let the cable twist your torso. Brace your abs to resist the rotation. Press in a straight line and don't let the shoulder roll forward."
+  },
+  {
+    "id": "gt:single-arm-cable-chest-press-low",
+    "name": "Single-Arm Low Cable Chest Press",
+    "aliases": ["single arm cable chest press low", "one-arm low cable press", "single-arm low-to-high cable press", "one arm cable chest press low"],
+    "description": "A standing one-arm cable press from a low pulley, pressing up and forward to work the upper chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts", "triceps", "obliques"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set one pulley at the lowest position and attach a single handle.",
+      "Stand facing away from the stack, take the handle in one hand and step forward into a staggered stance.",
+      "Start with your hand beside your chest, elbow bent and below the hand.",
+      "Press the handle up and forward until your arm is nearly straight, finishing around upper-chest to eye level.",
+      "Return the handle to the start under control.",
+      "Finish all reps, then switch arms."
+    ],
+    "formNotes": "Keep your hips and shoulders square; don't let the cable twist your torso. Keep the ribs down and don't arch the lower back to lift the weight."
+  },
+  {
+    "id": "gt:single-arm-cable-fly-high-to-low",
+    "name": "Single-Arm Cable Fly (High to Low)",
+    "aliases": ["single arm cable fly high to low", "one-arm cable crossover", "single-arm cable crossover high", "one arm high cable fly", "single arm high to low fly"],
+    "description": "A one-arm cable fly from a high pulley, sweeping down and across the body to work the chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set one pulley above shoulder height and attach a single handle.",
+      "Stand side-on to the stack, take the handle in the hand nearest the pulley and step out until the arm is stretched up and out to the side.",
+      "Keep a slight, fixed bend in the elbow.",
+      "Sweep the hand down and across your body in an arc until it finishes in front of your opposite hip.",
+      "Squeeze the chest briefly, then return along the same arc under control.",
+      "Finish all reps, then switch sides."
+    ],
+    "formNotes": "Move at the shoulder only; the elbow angle stays the same the whole time (it's a hug, not a press). Keep the torso still and stop the stretch where the shoulder still feels comfortable."
+  },
+  {
+    "id": "gt:single-arm-cable-fly-low-to-high",
+    "name": "Single-Arm Cable Fly (Low to High)",
+    "aliases": ["single arm cable fly low to high", "one-arm low cable fly", "single-arm low cable crossover", "one arm low to high fly"],
+    "description": "A one-arm cable fly from a low pulley, sweeping up and across the body to work the upper chest.",
+    "primaryMuscles": ["chest"],
+    "secondaryMuscles": ["front-delts"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set one pulley at the lowest position and attach a single handle.",
+      "Stand side-on to the stack, take the handle in the hand nearest the pulley and step out until the arm is stretched down and out to the side, palm forward.",
+      "Keep a slight, fixed bend in the elbow.",
+      "Sweep the hand up and across your body in an arc until it finishes in front of your face or upper chest.",
+      "Squeeze the chest briefly, then return along the same arc under control.",
+      "Finish all reps, then switch sides."
+    ],
+    "formNotes": "Move at the shoulder only; keep the elbow angle fixed. Don't lean back or shrug to lift the handle higher. Keep the torso square to the front."
+  },
+  {
+    "id": "gt:cable-lateral-raise",
+    "name": "Cable Lateral Raise",
+    "aliases": ["single-arm cable lateral raise", "cable side raise", "one arm cable lateral raise", "cable lateral", "standing cable lateral raise"],
+    "description": "A standing one-arm lateral raise from a low pulley for the side delts.",
+    "primaryMuscles": ["side-delts"],
+    "secondaryMuscles": ["traps", "front-delts"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set a pulley at the lowest position and attach a single handle.",
+      "Stand side-on to the stack and take the handle in the hand farthest from it, so the cable runs across the front of your body.",
+      "Start with the arm hanging in front of your hip, elbow slightly bent.",
+      "Raise the arm out to the side until your hand is about shoulder height.",
+      "Pause briefly, then lower slowly back to the start.",
+      "Finish all reps, then switch sides."
+    ],
+    "formNotes": "Lead with the elbow and keep it slightly bent. Stop at shoulder height and don't shrug the shoulder up toward your ear. Keep your torso still; holding the frame with your free hand helps."
+  },
+  {
+    "id": "gt:cable-squat",
+    "name": "Cable Squat",
+    "aliases": ["cable goblet squat", "low cable squat", "squat cable"],
+    "description": "A squat holding a low cable attachment in front of the body, working the quads and glutes.",
+    "primaryMuscles": ["quadriceps", "glutes"],
+    "secondaryMuscles": ["adductors", "hamstrings", "lower-back", "abdominals"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set a pulley at the lowest position and attach a rope, bar or V-bar.",
+      "Hold the attachment at your chest, step back a step or two and stand with feet about shoulder-width, toes turned out slightly.",
+      "Brace your abs and keep your chest up.",
+      "Bend at the knees and hips to sit straight down between your heels, as deep as you can keep a neutral back.",
+      "Drive through your whole foot to stand back up.",
+      "Repeat for the set."
+    ],
+    "formNotes": "Knees track over the toes, not caving in. Keep your heels down and your torso upright; the cable pulling forward helps you sit back and stay upright. Don't round the lower back at the bottom."
+  },
+  {
+    "id": "gt:cable-romanian-deadlift",
+    "name": "Cable Romanian Deadlift",
+    "aliases": ["cable rdl", "cable stiff-leg deadlift", "cable stiff leg deadlift", "rdl cable"],
+    "description": "A hip hinge holding a low cable attachment, working the hamstrings and glutes.",
+    "primaryMuscles": ["hamstrings", "glutes"],
+    "secondaryMuscles": ["lower-back", "forearms", "adductors"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set a pulley at the lowest position and attach a straight bar or rope.",
+      "Grab the attachment, stand up with it, and step back so there is tension on the cable; feet about hip-width.",
+      "With knees slightly bent and back flat, push your hips back and let the hands slide down the front of your legs.",
+      "Lower until you feel a strong stretch in the hamstrings, usually around mid-shin, without rounding your back.",
+      "Drive the hips forward to stand back up, squeezing the glutes at the top.",
+      "Repeat for the set."
+    ],
+    "formNotes": "It's a hinge, not a squat: the knee bend stays small and fixed while the hips move back. Keep the back flat and the attachment close to your legs. Don't lean back at the top."
+  },
+  {
+    "id": "gt:cable-side-bend",
+    "name": "Cable Side Bend",
+    "aliases": ["low cable side bend", "standing cable side bend", "one-arm cable side bend", "cable oblique side bend"],
+    "description": "A standing side bend holding a low cable handle in one hand, working the obliques.",
+    "primaryMuscles": ["obliques"],
+    "secondaryMuscles": ["abdominals", "lower-back"],
+    "equipment": ["cable"],
+    "instructions": [
+      "Set a pulley at the lowest position and attach a single handle.",
+      "Stand side-on to the stack with feet hip-width and hold the handle in the hand nearest the pulley, arm straight.",
+      "Let the weight pull you gently into a side bend toward the stack.",
+      "Using the obliques on the far side, bend the other way until you are upright or slightly past.",
+      "Pause, then return to the start under control.",
+      "Finish all reps, then switch sides."
+    ],
+    "formNotes": "Bend straight sideways; don't twist or lean forward or back. Keep the working arm straight and the hips still. Use a moderate weight and full control rather than a big range."
+  },
+  {
+    "id": "gt:assisted-pull-up",
+    "name": "Assisted Pull-Up",
+    "aliases": ["assisted pull up", "assisted pullup", "machine assisted pull-up", "assisted pull-up machine", "assisted chin-up", "gravitron"],
+    "description": "A pull-up on an assisted machine where a counterweight takes off part of your bodyweight; works the lats and upper back.",
+    "primaryMuscles": ["lats"],
+    "secondaryMuscles": ["biceps", "middle-back", "rear-delts", "forearms", "traps"],
+    "equipment": ["machine"],
+    "instructions": [
+      "Set the assistance weight; more weight means more help.",
+      "Step onto the platform or kneel on the pad and grab the handles with the grip you want (overhand for pull-ups, underhand for chin-ups).",
+      "Start hanging with arms straight and shoulders pulled slightly down.",
+      "Pull your chest up toward the handles by driving the elbows down to your sides until your chin is above your hands.",
+      "Lower slowly until your arms are straight again.",
+      "Repeat for the set, then step off carefully."
+    ],
+    "formNotes": "Start each rep by pulling the shoulder blades down, not by shrugging. Keep the body still; no kicking. Lower under control all the way to straight arms. Log the assistance weight; lower assistance means a harder set."
+  }
+]

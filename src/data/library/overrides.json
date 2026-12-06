@@ -1,0 +1,124 @@
+{
+  "Seated_Cable_Rows": {
+    "aliases": ["seated cable row", "cable row", "seated row", "low row", "seated v-bar row"],
+    "formNotes": "Keep your torso nearly upright and still once you are in position; don't rock back to move the weight. Pull to the lower ribs, lead with the elbows and squeeze the shoulder blades together. Let the shoulders reach forward under control at the end of each rep."
+  },
+  "Seated_One-arm_Cable_Pulley_Rows": {
+    "aliases": ["single-arm cable row", "one-arm cable row", "single arm seated cable row", "one arm cable row"],
+    "formNotes": "Keep the hips and shoulders square; don't twist the torso to finish the pull. Lead with the elbow and keep it close to your side."
+  },
+  "V-Bar_Pulldown": {
+    "aliases": ["v-bar lat pulldown", "v bar pulldown", "neutral-grip lat pulldown", "close-grip v-bar pulldown", "v-grip pulldown"],
+    "formNotes": "Lean back only slightly and keep the chest up. Pull the handle to the upper chest by driving the elbows down; don't swing. Let the arms straighten fully at the top."
+  },
+  "Close-Grip_Front_Lat_Pulldown": {
+    "aliases": ["close-grip lat pulldown", "close grip pulldown", "narrow grip lat pulldown"]
+  },
+  "Wide-Grip_Lat_Pulldown": {
+    "aliases": ["lat pulldown", "wide grip pulldown", "wide lat pulldown", "lat pull down"],
+    "formNotes": "Pull the bar to the upper chest, not behind the neck. Start by pulling the shoulders down, then drive the elbows down and back. Keep the torso still and let the arms straighten fully at the top."
+  },
+  "One_Arm_Lat_Pulldown": {
+    "aliases": ["single-arm lat pulldown", "one-arm pulldown", "single arm cable pulldown", "single-arm pulldown"],
+    "formNotes": "Keep the torso still; don't lean or twist to finish. Pull the elbow down toward your hip and let the arm reach fully at the top."
+  },
+  "Face_Pull": {
+    "aliases": ["face pulls", "rope face pull", "cable face pull"],
+    "instructions": [
+      "Set a pulley at upper-chest to face height and attach a rope.",
+      "Grab the rope with both hands, palms facing in or down, and step back until your arms are straight and the weight lifts.",
+      "Pull the rope toward your face, separating the ends as you go so your hands finish beside your ears.",
+      "Keep your upper arms about parallel to the floor and finish with your elbows high and out to the sides.",
+      "Pause, then let the arms straighten under control.",
+      "Repeat for the set."
+    ],
+    "formNotes": "Use a light weight and full control. Pull apart and back, not down; elbows stay high. Don't lean back or shrug."
+  },
+  "Standing_Cable_Chest_Press": {
+    "aliases": ["cable chest press middle", "middle cable chest press", "mid cable chest press", "standing cable press", "cable press"],
+    "formNotes": "Press straight forward in line with the cables. Keep the shoulder blades pulled back and the chest up. Brace your abs so the cables don't pull you backward."
+  },
+  "Cable_Crossover": {
+    "aliases": ["cable fly high to low", "high-to-low cable fly", "high cable fly", "cable fly", "high to low crossover", "cable flye"],
+    "formNotes": "Keep a slight, fixed bend in the elbows; it's a hug, not a press. Bring the hands down and together in front of your hips or lower chest. Control the stretch on the way back."
+  },
+  "Low_Cable_Crossover": {
+    "aliases": ["cable fly low to high", "low-to-high cable fly", "low cable fly", "low to high crossover"],
+    "formNotes": "Keep a slight, fixed bend in the elbows. Sweep the hands up and together in front of the upper chest. Don't lean back or shrug to lift the handles."
+  },
+  "Triceps_Pushdown_-_Rope_Attachment": {
+    "aliases": ["rope pushdown", "rope pressdown", "tricep rope pushdown", "triceps rope pushdown", "rope tricep extension"],
+    "formNotes": "Keep the elbows pinned at your sides; only the forearms move. Spread the rope ends apart at the bottom and fully straighten the arms. Don't lean over the weight."
+  },
+  "Triceps_Pushdown": {
+    "aliases": ["bar pushdown", "tricep pushdown", "triceps pressdown", "tricep pressdown", "straight bar pushdown", "cable pushdown", "bar pressdown"],
+    "formNotes": "Keep the elbows pinned at your sides; only the forearms move. Fully straighten the arms at the bottom and control the bar on the way up. Don't lean over the weight."
+  },
+  "Cable_Hammer_Curls_-_Rope_Attachment": {
+    "aliases": ["cable rope curl", "cable rope hammer curl", "rope hammer curl", "cable hammer curl", "rope curl"],
+    "secondaryMuscles": ["forearms"],
+    "formNotes": "Keep the elbows at your sides and the palms facing each other. Don't swing the body; lower under control."
+  },
+  "Standing_Biceps_Cable_Curl": {
+    "aliases": ["cable bar curl", "cable curl", "straight bar cable curl", "cable biceps curl", "cable bicep curl"],
+    "formNotes": "Keep the elbows still at your sides and the torso upright. Squeeze at the top and lower all the way under control."
+  },
+  "Front_Cable_Raise": {
+    "aliases": ["cable front raise", "single-arm cable front raise", "front raise cable"],
+    "formNotes": "Raise to about shoulder height with a slight bend in the elbow. Keep the torso still; no swinging or leaning back."
+  },
+  "Cable_Rear_Delt_Fly": {
+    "aliases": ["cable reverse fly", "rear delt cable fly", "reverse cable fly", "cable rear delt flye", "cable reverse flye"],
+    "secondaryMuscles": ["middle-back", "traps"],
+    "formNotes": "Use a light weight and keep the arms almost straight. Move the arms out and back in a wide arc; don't pull with the back or shrug."
+  },
+  "Pull_Through": {
+    "aliases": ["cable pull-through", "cable pull through", "pull-through", "glute pull through"],
+    "instructions": [
+      "Set a pulley at the lowest position and attach a rope.",
+      "Stand facing away from the stack, straddling the cable, and reach between your legs to grab the rope with both hands.",
+      "Walk forward a couple of steps and set your feet a little wider than hip-width.",
+      "With knees slightly bent and back flat, push your hips back and let the rope travel back between your legs.",
+      "Drive your hips forward to stand tall, squeezing the glutes; your arms stay straight and just hold the rope.",
+      "Repeat for the set."
+    ],
+    "formNotes": "It's a hip hinge: the hips move back and forward, the knee bend stays small. Don't pull with the arms or lean back at the top. Keep the back flat."
+  },
+  "Cable_Shrugs": {
+    "aliases": ["cable shrug", "cable bar shrug"],
+    "formNotes": "Lift the shoulders straight up toward the ears and pause; don't roll them. Keep the arms straight."
+  },
+  "Standing_Cable_Wood_Chop": {
+    "aliases": ["cable woodchopper", "cable woodchopper high to low", "high-to-low woodchopper", "woodchopper", "wood chop", "cable wood chop", "high to low cable chop"],
+    "formNotes": "Rotate through the torso and hips together, pivoting on the back foot. Keep the arms long and the movement controlled; don't yank the handle."
+  },
+  "Standing_Cable_Lift": {
+    "aliases": ["cable woodchopper low to high", "low-to-high woodchopper", "reverse woodchopper", "cable lift", "low to high cable chop", "low to high wood chop"],
+    "formNotes": "Rotate through the torso and hips together, pivoting on the back foot. Keep the arms long and the movement controlled; don't arch the lower back at the top."
+  },
+  "One-Arm_High-Pulley_Cable_Side_Bends": {
+    "aliases": ["high pulley side bend", "high cable side crunch"]
+  },
+  "Seated_Calf_Raise": {
+    "aliases": ["seated calf raises", "seated calf raise machine", "seated calf"],
+    "formNotes": "Use a full range: let the heels drop for a stretch, then rise all the way onto the balls of the feet. Pause at the top and avoid bouncing."
+  },
+  "Seated_Leg_Curl": {
+    "aliases": ["leg curl", "hamstring curl", "seated hamstring curl", "leg curl machine"],
+    "formNotes": "Line the knee up with the machine's pivot. Curl all the way and control the return; don't let the weight stack slam."
+  },
+  "Lying_Leg_Curls": {
+    "aliases": ["lying leg curl", "prone leg curl"]
+  },
+  "Leg_Extensions": {
+    "aliases": ["leg extension", "quad extension", "leg extension machine", "seated leg extension"],
+    "formNotes": "Line the knee up with the machine's pivot. Straighten the legs fully and pause, then lower under control."
+  },
+  "Dumbbell_Shrug": {
+    "aliases": ["dumbbell shrugs", "db shrug", "db shrugs"],
+    "formNotes": "Lift the shoulders straight up toward the ears and pause; don't roll them. Keep the arms straight."
+  },
+  "Band_Assisted_Pull-Up": {
+    "aliases": ["band pull-up", "banded pull-up"]
+  }
+}
