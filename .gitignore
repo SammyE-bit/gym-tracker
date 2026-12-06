@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dev-dist/
+test-results/
+playwright-report/
+blob-report/
+coverage/
+.scratch/
+*.local
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
