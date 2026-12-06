@@ -1,0 +1,10 @@
+import { Screen } from '../components/ui'
+
+// STUB: replaced by the feature build.
+export default function HistoryList(_props: { params: string[]; query: URLSearchParams }) {
+  return (
+    <Screen title="HistoryList">
+      <p className="muted">Not built yet.</p>
+    </Screen>
+  )
+}
