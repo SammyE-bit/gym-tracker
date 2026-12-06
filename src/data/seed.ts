@@ -10,8 +10,7 @@ import seedData from './library/exercises.json'
 // - Deleted/archived seed entries are not resurrected: we remember which seed
 //   ids were ever inserted in the `seededIds` setting.
 
-export type SeedExercise = Omit<Exercise, 'createdAt' | 'updatedAt' | 'source' | 'custom' | 'media'> &
-  Partial<Pick<Exercise, 'media'>>
+export type SeedExercise = Omit<Exercise, 'createdAt' | 'updatedAt' | 'source' | 'custom'>
 
 export const SEED_EXERCISES = seedData as unknown as SeedExercise[]
 
@@ -25,7 +24,7 @@ export async function ensureSeeded(): Promise<number> {
       if (already.has(s.id)) continue
       already.add(s.id)
       if (await db.exercises.get(s.id)) continue
-      toAdd.push({ media: [], ...s, custom: false, source: 'seed', createdAt: now, updatedAt: now })
+      toAdd.push({ ...s, custom: false, source: 'seed', createdAt: now, updatedAt: now })
     }
     if (toAdd.length) await db.exercises.bulkAdd(toAdd)
     await db.settings.put({ key: 'seededIds', value: [...already], updatedAt: now })

@@ -1,66 +1,29 @@
-/* Styling approach: plain CSS with custom properties (design tokens).
-   No CSS framework, no runtime CSS-in-JS. See DECISIONS.md. */
+/* Deliberately plain and neutral (docs/SCOPE-CORRECTION.md): Sammy designs the
+   look later. System colours only; the phone's own light/dark setting applies.
+   Only what's needed to be readable and usable on a phone. */
 
-:root,
-:root[data-theme='dark'] {
-  --bg: #0f1115;
-  --surface: #181b22;
-  --surface-2: #222631;
-  --border: #2e3340;
-  --text: #f2f4f8;
-  --text-2: #b4bac6;
-  --muted: #7d8494; /* grey "last time" numbers */
-  --accent: #5ec2ff;
-  --accent-ink: #04121c;
-  --done: #49d17d;
-  --danger: #ff6b6b;
-  --warn: #f5c451;
-  --primary-muscle: #ff7a45;
-  --secondary-muscle: rgba(255, 122, 69, 0.38);
-  --body-fill: #2a2f3b;
-  --body-stroke: #474e5e;
-  color-scheme: dark;
-}
-
-:root[data-theme='light'] {
-  --bg: #f6f7f9;
-  --surface: #ffffff;
-  --surface-2: #eceef2;
-  --border: #d5d9e0;
-  --text: #11141a;
-  --text-2: #3e4552;
-  --muted: #7a8190;
-  --accent: #0068b3;
-  --accent-ink: #ffffff;
-  --done: #1a8f4a;
-  --danger: #c62828;
-  --warn: #9a6a00;
-  --primary-muscle: #e0531c;
-  --secondary-muscle: rgba(224, 83, 28, 0.35);
-  --body-fill: #e3e6eb;
-  --body-stroke: #a9b0bc;
-  color-scheme: light;
+:root {
+  color-scheme: light dark;
+  --border: color-mix(in srgb, CanvasText 25%, Canvas);
+  --muted: color-mix(in srgb, CanvasText 60%, Canvas);
+  /* muscle map */
+  --body-fill: color-mix(in srgb, CanvasText 10%, Canvas);
+  --body-stroke: color-mix(in srgb, CanvasText 40%, Canvas);
+  --primary-muscle: #d9480f;
+  --secondary-muscle: rgba(217, 72, 15, 0.35);
 }
 
 * {
   box-sizing: border-box;
 }
 
-html,
-body,
-#root {
-  margin: 0;
-  min-height: 100%;
-  background: var(--bg);
-  color: var(--text);
-}
-
 body {
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+  font-family: system-ui, sans-serif;
   font-size: 17px;
   line-height: 1.4;
-  -webkit-tap-highlight-color: transparent;
-  overscroll-behavior-y: contain;
 }
 
 button,
@@ -68,14 +31,8 @@ input,
 select,
 textarea {
   font: inherit;
-  color: inherit;
 }
 
-a {
-  color: var(--accent);
-}
-
-/* ---------- layout ---------- */
 .screen {
   max-width: 640px;
   margin: 0 auto;
@@ -92,8 +49,7 @@ a {
   align-items: center;
   gap: 8px;
   padding: 8px 12px;
-  min-height: 56px;
-  background: var(--bg);
+  background: Canvas;
   border-bottom: 1px solid var(--border);
 }
 
@@ -101,7 +57,6 @@ a {
   flex: 1;
   margin: 0;
   font-size: 20px;
-  font-weight: 650;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -115,191 +70,61 @@ a {
   gap: 12px;
 }
 
-.bottom-bar {
-  position: sticky;
-  bottom: 0;
-  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-  background: var(--bg);
-  border-top: 1px solid var(--border);
-  display: flex;
-  gap: 8px;
-}
-
 .row {
   display: flex;
   align-items: center;
   gap: 8px;
 }
-.row.wrap {
-  flex-wrap: wrap;
-}
 .grow {
   flex: 1;
   min-width: 0;
 }
-.stack {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-/* ---------- surfaces ---------- */
-.card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 14px;
-}
-
-.list {
-  display: flex;
-  flex-direction: column;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  overflow: hidden;
-}
-
-.list-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 56px;
-  padding: 10px 14px;
-  border: 0;
-  border-bottom: 1px solid var(--border);
-  background: transparent;
-  text-align: left;
-  width: 100%;
-  cursor: pointer;
-}
-.list-item:last-child {
-  border-bottom: 0;
-}
-.list-item:active {
-  background: var(--surface-2);
-}
-
-.section-title {
-  margin: 8px 0 0;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text-2);
-}
-
 .muted {
   color: var(--muted);
 }
-.small {
-  font-size: 14px;
-}
-.danger-text {
-  color: var(--danger);
-}
 
-/* ---------- controls ---------- */
+/* Large enough tap targets for one-handed use. */
+button,
 .btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: 48px;
-  padding: 0 16px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: var(--surface-2);
-  font-weight: 600;
-  cursor: pointer;
-  user-select: none;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 14px;
 }
-.btn:active {
-  transform: scale(0.98);
-}
-.btn:disabled {
-  opacity: 0.45;
-}
-.btn.primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-ink);
-}
-.btn.danger {
-  background: transparent;
-  border-color: var(--danger);
-  color: var(--danger);
-}
-.btn.ghost {
-  background: transparent;
-  border-color: transparent;
-}
-.btn.big {
-  min-height: 64px;
-  font-size: 20px;
-  border-radius: 16px;
-}
-.btn.block {
+
+input,
+select,
+textarea {
+  min-height: 44px;
+  padding: 8px 10px;
   width: 100%;
 }
-.btn.icon {
-  min-width: 48px;
+
+.list {
+  margin: 0;
   padding: 0;
-  font-size: 22px;
+  list-style: none;
+  border-top: 1px solid var(--border);
 }
-
-.input,
-.select,
-.textarea {
+.list > li {
+  border-bottom: 1px solid var(--border);
+}
+.list-item {
+  display: block;
   width: 100%;
-  min-height: 48px;
-  padding: 10px 12px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: var(--surface-2);
-}
-.textarea {
-  min-height: 80px;
-  resize: vertical;
-}
-.input:focus,
-.select:focus,
-.textarea:focus {
-  outline: 2px solid var(--accent);
-  outline-offset: 0;
+  min-height: 52px;
+  padding: 12px 4px;
+  text-align: left;
+  background: none;
+  border: 0;
+  color: inherit;
+  text-decoration: none;
 }
 
-label.field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-size: 14px;
-  color: var(--text-2);
-}
-
-.chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 0 12px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface-2);
-  font-size: 14px;
-  cursor: pointer;
-}
-.chip.on {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--accent-ink);
-}
-
-/* ---------- overlays ---------- */
 .overlay {
   position: fixed;
   inset: 0;
   z-index: 50;
-  background: rgba(0, 0, 0, 0.55);
+  background: rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -307,11 +132,10 @@ label.field {
 .sheet {
   width: 100%;
   max-width: 640px;
-  max-height: 92dvh;
+  max-height: 90dvh;
   overflow: auto;
-  background: var(--surface);
-  border-radius: 18px 18px 0 0;
-  padding: 16px 16px calc(16px + env(safe-area-inset-bottom));
+  background: Canvas;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -319,29 +143,4 @@ label.field {
 .sheet h2 {
   margin: 0;
   font-size: 20px;
-}
-
-.banner {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 12px;
-  border-radius: 12px;
-  background: var(--surface-2);
-  border: 1px solid var(--warn);
-  font-size: 15px;
-}
-
-.toast {
-  position: fixed;
-  left: 50%;
-  bottom: calc(88px + env(safe-area-inset-bottom));
-  transform: translateX(-50%);
-  z-index: 60;
-  padding: 10px 16px;
-  border-radius: 12px;
-  background: var(--text);
-  color: var(--bg);
-  font-weight: 600;
-  max-width: 90vw;
 }

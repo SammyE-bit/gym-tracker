@@ -31,18 +31,3 @@ export const MUSCLE_IDS: string[] = MUSCLES.map((m) => m.id)
 export function muscleLabel(id: string): string {
   return MUSCLES.find((m) => m.id === id)?.label ?? id
 }
-
-export const EQUIPMENT = [
-  'cable',
-  'machine',
-  'dumbbell',
-  'barbell',
-  'kettlebell',
-  'bands',
-  'body only',
-  'e-z curl bar',
-  'smith machine',
-  'other',
-] as const
-
-export const MOVEMENTS = ['push', 'pull', 'squat', 'hinge', 'lunge', 'isolation', 'core', 'carry', 'other'] as const
