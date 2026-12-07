@@ -25,9 +25,12 @@ Nothing is published yet (your call). The one step left: pick a host in
 Then on the phone: open the address in **Chrome → ⋮ menu → Install app** (or
 Add to Home screen).
 
-GitHub: not touched. The GitHub CLI isn't installed on this PC, so per the
-rules everything stayed as local commits. Steps to push to a private
-`gym-tracker` repo are in [DEPLOY.md](DEPLOY.md).
+GitHub: Sammy wants the source pushed to a private `gym-tracker` repo. Sammy
+reports installing GitHub CLI, but `gh` was not available on PATH in the
+terminal checked for this handoff. No remote is configured and no push has
+occurred. Once `gh` is available, confirm authentication and the private
+remote before pushing. Pushing source is separate from deploying or publishing
+the app. Deployment options are in [DEPLOY.md](DEPLOY.md).
 
 ## What your correction changed
 - **Removed** (own commit `9a72a9a`, restorable from git): type definitions and
@@ -51,6 +54,20 @@ rules everything stayed as local commits. Steps to push to a private
 - How set rows are laid out in the logger (seconds/note sit behind "+ seconds / note")
 - The library loads as one ~1.1 MB file; fine offline, could be split later
 
+## Not built: proposals, not commitments
+The corrected phase-one scope is reported complete. Other ideas from the
+original seed prompt were deliberately excluded: advanced set/workout logging,
+history charts and export tools, CSV mapping/review/undo options, and library
+filters or effort fields. The complete list is in [docs/PROPOSALS.md](docs/PROPOSALS.md).
+
+## Commit-history note
+The main implementation landed in one broad commit (about 60 files and 5,788
+insertions). The seed prompt required commits at milestones without defining
+their size; the later scope correction requested a final commit. This makes
+the implementation harder to review in smaller pieces, but the history alone
+doesn't establish a tool failure. For future work, independently testable
+features should be easier to review if kept in smaller commits.
+
 ## Decisions made for you
 All listed with alternatives in [DECISIONS.md](DECISIONS.md). The big ones:
 built in this folder (`Lifting Tracker - v1`) rather than a new `Gym Tracker`
@@ -59,7 +76,7 @@ sessions are view-only; CSV dates like 03/04 read as month/day (switchable).
 
 ## Questions for you
 1. Keep the folder name `Lifting Tracker - v1`, or rename it to `Gym Tracker`?
-2. Which host do you want (GitHub Pages needs a paid plan for a private repo; Cloudflare Pages and Netlify are free)? Want me to install the GitHub CLI and push to your private repo?
+2. Which host do you want (GitHub Pages needs a paid plan for a private repo; Cloudflare Pages and Netlify are free)?
 3. Do you ever log in kg? New sets start in lb right now.
 4. Can you share a real Caliber export? The importer was tested on a *guess* at its shape (`docs/sample-imports/caliber-guess.csv`).
 5. Should finished sessions be editable, or is view + delete right?
