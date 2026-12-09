@@ -30,3 +30,11 @@ From the library section of the seed prompt (not built):
 - Library filters by muscle, equipment and movement.
 - An editable label for the "My lifts" section.
 - An optional effort/RIR field per set.
+
+Added by Sammy on 2026-12-09 (a "later", not built; details still to be pinned down):
+
+- Specific support for foldable phones and landscape mode. Note: the app's
+  install manifest currently locks it to portrait (`orientation: 'portrait'`
+  in `vite.config.ts`), so landscape would need that changed too. Open
+  questions for Sammy: which device, and what should landscape/unfolded do
+  differently (e.g. two panes side by side, bigger set-entry area)?
