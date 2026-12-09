@@ -171,3 +171,14 @@ Details and the full mapping: `docs/LIBRARY.md`.
   switch on the import screen. Dates with a day above 12 are read either way.
 - **The exercise library is bundled into the app (≈0.7 MB of JSON),** making
   the main file ~1.1 MB. It's cached for offline use. — Alt: load it lazily.
+
+## Hosting (2026-12-09)
+
+- **Sammy chose a public repo + GitHub Pages:** free, set up entirely from the
+  PC while Sammy was away. Permanent address:
+  https://sammye-bit.github.io/gym-tracker/ (phone data is tied to it).
+  The repo holds no personal data (no-reply commit email, made-up sample CSVs).
+  — Alt: private repo + Cloudflare Pages (free, but needs a browser sign-in on
+  the PC); private repo + GitHub Pages (needs a paid plan).
+- **Publishing stays manual** (`gh workflow run deploy-pages.yml` or Actions →
+  Run workflow); pushing never publishes. — Alt: publish on every push.
